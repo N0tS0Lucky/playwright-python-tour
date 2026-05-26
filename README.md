@@ -41,9 +41,10 @@ its own.
 ## Setup
 
 ```bash
-cd /home/mark/Dev/playwright-demo
+git clone https://github.com/N0tS0Lucky/playwright-python-tour.git
+cd playwright-python-tour
 
-# 1. Isolated environment (this machine has no system pip; the venv provides one)
+# 1. Isolated environment (keeps dependencies project-local; the venv ships its own pip)
 python3 -m venv .venv
 source .venv/bin/activate
 
@@ -52,8 +53,7 @@ pip install -r requirements.txt
 
 # 3. Install the browser binaries Playwright drives.
 #    Use Playwright's OWN installer (this one), NOT the separate `playwright-cli`
-#    JS tool, which hangs on this machine. Chromium is largely cached already, so
-#    this is usually fast or a no-op.
+#    JS tool. This downloads Chromium the first time (skipped if already cached).
 playwright install chromium
 ```
 
