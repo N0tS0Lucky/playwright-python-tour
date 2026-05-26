@@ -1,0 +1,3 @@
+# Playwright for Python. Pinned to the version this tour was verified against.
+# To upgrade later: bump this, reinstall, and re-run `playwright install chromium`.
+playwright==1.60.0

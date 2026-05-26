@@ -1,0 +1,9 @@
+# Virtual environment
+.venv/
+
+# Tour output (screenshots + scraped data)
+screenshots/
+
+# Python caches
+__pycache__/
+*.pyc
